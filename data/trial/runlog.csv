@@ -66,3 +66,4 @@ run_date,platform,trigger,actual_start,finish,duration_s,attempts,final_status,r
 2026-12-11,github_actions,schedule,2026-12-11T19:43:34+08:00,2026-12-11T19:43:39+08:00,4,1,not_ready_by_deadline,,True,False,False,True,9,0,header
 2026-12-12,github_actions,schedule,2026-12-12T19:56:51+08:00,2026-12-12T19:56:55+08:00,4,1,ready,1,True,True,True,True,9,0,header
 2026-12-13,github_actions,schedule,2026-12-13T17:44:35+08:00,2026-12-13T17:44:40+08:00,4,1,ready,1,True,True,True,True,9,0,header
+2026-12-14,github_actions,schedule,2026-12-14T18:08:39+08:00,2026-12-14T18:08:44+08:00,4,1,not_ready_by_deadline,,True,False,False,True,9,0,header
