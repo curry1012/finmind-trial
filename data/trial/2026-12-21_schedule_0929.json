@@ -1,0 +1,164 @@
+{
+ "platform": "github_actions",
+ "trigger": "schedule",
+ "run_date": "2026-12-21",
+ "scheduled_nominal": "06:30",
+ "actual_start": "2026-12-21T09:29:58+08:00",
+ "finish": "2026-12-21T09:30:03+08:00",
+ "expected_us_date": "2026-12-18",
+ "expected_tw_date": "2026-12-18",
+ "final_status": "ready",
+ "ready_at_attempt": 1,
+ "attempts": [
+  {
+   "n": 1,
+   "started_at": "2026-12-21T09:29:58+08:00",
+   "finished_at": "2026-12-21T09:30:03+08:00",
+   "flags": {
+    "us_ready": true,
+    "tw_ready": true,
+    "inst_ready": true,
+    "margin_ready": true,
+    "all_ready": true
+   },
+   "calls": 9,
+   "errors": 0,
+   "error_list": [],
+   "auth_mode": "header",
+   "records": [
+    {
+     "key": "^IXIC",
+     "data_date": "2026-12-18",
+     "payload": {
+      "close": 24888.18,
+      "prev_date": "2026-12-17",
+      "prev_close": 24420.18,
+      "change": 468.0,
+      "pct": 1.92
+     }
+    },
+    {
+     "key": "^SOX",
+     "data_date": "2026-12-18",
+     "payload": {
+      "close": 10194.41,
+      "prev_date": "2026-12-17",
+      "prev_close": 10180.03,
+      "change": 14.38,
+      "pct": 0.14
+     }
+    },
+    {
+     "key": "NVDA",
+     "data_date": "2026-12-18",
+     "payload": {
+      "close": 141.22,
+      "prev_date": "2026-12-17",
+      "prev_close": 137.77,
+      "change": 3.45,
+      "pct": 2.5
+     }
+    },
+    {
+     "key": "TSM",
+     "data_date": "2026-12-18",
+     "payload": {
+      "close": 355.06,
+      "prev_date": "2026-12-17",
+      "prev_close": 357.07,
+      "change": -2.01,
+      "pct": -0.56
+     }
+    },
+    {
+     "key": "TAIEX",
+     "data_date": "2026-12-18",
+     "payload": {
+      "close": 38437.38,
+      "spread": 170.15,
+      "pct": 0.44,
+      "trading_money_100m": 10597.04
+     }
+    },
+    {
+     "key": "INST",
+     "data_date": "2026-12-18",
+     "payload": {
+      "Dealer_self": {
+       "buy": 11710520799,
+       "sell": 8772269976,
+       "net_100m": 29.38
+      },
+      "Dealer_Hedging": {
+       "buy": 2444210480,
+       "sell": 3601108875,
+       "net_100m": -11.57
+      },
+      "Foreign_Dealer_Self": {
+       "buy": 0,
+       "sell": 0,
+       "net_100m": 0.0
+      },
+      "Investment_Trust": {
+       "buy": 77017785288,
+       "sell": 78100257823,
+       "net_100m": -10.82
+      },
+      "Foreign_Investor": {
+       "buy": 488326664632,
+       "sell": 467555806425,
+       "net_100m": 207.71
+      },
+      "total": {
+       "buy": 579499181199,
+       "sell": 558029443099,
+       "net_100m": 214.7
+      }
+     }
+    },
+    {
+     "key": "MARGIN",
+     "data_date": "2026-12-18",
+     "payload": {
+      "rows": [
+       {
+        "TodayBalance": 8473853,
+        "YesBalance": 8530791,
+        "buy": 337843,
+        "date": "2026-12-18",
+        "name": "MarginPurchase",
+        "Return": 13996,
+        "sell": 380785
+       },
+       {
+        "TodayBalance": 187985,
+        "YesBalance": 186581,
+        "buy": 20817,
+        "date": "2026-12-18",
+        "name": "ShortSale",
+        "Return": 7467,
+        "sell": 29688
+       },
+       {
+        "TodayBalance": 421964389000,
+        "YesBalance": 424526530000,
+        "buy": 22555592000,
+        "date": "2026-12-18",
+        "name": "MarginPurchaseMoney",
+        "Return": 1067139000,
+        "sell": 24050594000
+       }
+      ]
+     }
+    },
+    {
+     "key": "US10Y",
+     "data_date": "2026-12-18",
+     "payload": {
+      "value": 4.98
+     }
+    }
+   ]
+  }
+ ]
+}
